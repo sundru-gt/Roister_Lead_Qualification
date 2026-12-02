@@ -1,0 +1,2 @@
+CREATE INDEX "leads_campaign_row_idx" ON "leads" USING btree ("campaign_id","row_index");--> statement-breakpoint
+CREATE INDEX "leads_campaign_final_row_idx" ON "leads" USING btree ("campaign_id","final_status","row_index");
