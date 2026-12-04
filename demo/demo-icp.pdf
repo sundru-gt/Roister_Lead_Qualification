@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1236 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(Roister Demo Ideal Customer Profile \(ICP\)) Tj
+T* () Tj
+T* (ORGANIZATION: Roister Core) Tj
+T* (PRODUCT: AI-driven B2B Sales Development and Outbound Automation Platform) Tj
+T* () Tj
+T* (TARGET COMPANY SEGMENTS:) Tj
+T* (- B2B SaaS and Software Development Companies) Tj
+T* (- Market Research and Consulting Firms) Tj
+T* (- Cloud Infrastructure, DevOps, and IT Consulting Firms) Tj
+T* (- B2B Marketing Agencies and Logistics SaaS Providers) Tj
+T* () Tj
+T* (FIRMOGRAPHICS:) Tj
+T* (- Headcount: 51 to 250 employees \(mid-market focus; exclude >1,000 enterprises\)) Tj
+T* (- Geography: North America and Europe \(US, Canada, UK, Ireland\)) Tj
+T* (- Disqualify: Construction, local retail/food, and mega-enterprises) Tj
+T* () Tj
+T* (TARGET DECISION MAKERS \(BUYER TITLES\):) Tj
+T* (- Primary: Chief Marketing Officer \(CMO\), Director of Sales, Chief Technology Officer \(CTO\)) Tj
+T* (- Secondary: VP of Strategy, Sales Manager, Engineering Manager) Tj
+T* (- Disqualify: Interns, Office Coordinators, Support Representatives) Tj
+T* () Tj
+T* (POSITIVE FIT SIGNALS:) Tj
+T* (- Goal to reduce SDR costs and automate manual lead qualification) Tj
+T* (- Scaling B2B outbound sales or demand generation efforts) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001529 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1599
+%%EOF
